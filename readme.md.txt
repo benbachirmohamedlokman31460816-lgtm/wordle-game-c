@@ -25,7 +25,7 @@ gcc main.c -o wordle
 
 
 Run the program with
-./main
+./wordle
 
 
 example of output :
